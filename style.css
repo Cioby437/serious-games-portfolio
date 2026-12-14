@@ -92,3 +92,5 @@ figcaption { margin-top: .625rem; font-size: 1rem; color: var(--soft); }
 .next a:hover { color: var(--green); }
 .next span { display: block; font: 400 1rem/1.4 Barlow, sans-serif; color: var(--soft); }
 @media (max-width: 760px) { .block { grid-template-columns: 1fr; } }
+.head .logo { width: auto; height: 4.5rem; margin-top: 1.75rem; border-radius: 4px; box-shadow: 0 0 0 1px var(--line); }
+.head .logo.tall { height: 8.5rem; }
