@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health App, Toma Ciobotenco</title>
+<meta name="description" content="A Unity farming app that teaches children about healthy food, with Chicko the chick as a guide.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="../">Toma Ciobotenco</a>
+  <nav aria-label="Sections"><a href="../#work">Work</a><a href="../#about">About</a><a href="../#contact">Contact</a></nav>
+</header>
+<main>
+  <a class="back" href="../#work">All work</a>
+  <section class="head">
+    <h1>Health App</h1>
+    <p class="lede">A farming app for children, made to help prevent childhood obesity. They grow strawberries, feed the animals, trade at the market and cook a meal, learning where healthy food comes from along the way.</p>
+    <dl class="facts">
+      <div><dt>My role</dt><dd>Technical designer, UI and mascot</dd></div>
+      <div><dt>Context</dt><dd>Year 3 internship, team project, 2025</dd></div>
+      <div><dt>Platform</dt><dd>Mobile, tap to play</dd></div>
+      <div><dt>Tools</dt><dd>Unity 6, URP, Photoshop</dd></div>
+    </dl>
+  </section>
+
+  <figure class="wide">
+    <img src="../media/health-app/mission-board.webp" alt="The farm's mission board, with Chicko the chick peeking out from behind it." width="1600" height="900">
+    <figcaption>The mission board, where each mission starts.</figcaption>
+  </figure>
+
+  <div class="story">
+    <section class="block">
+      <h2>How it plays</h2>
+      <div class="text">
+        <p>The farm is one scene that the camera moves around. Tapping an object zooms in on it, and each mission is a short chain of tasks:</p>
+        <ol>
+          <li>Accept a mission at the board.</li>
+          <li>Buy chicken feed at the shop and feed the chickens.</li>
+          <li>Buy strawberry seeds, then grab the watering can and compost.</li>
+          <li>Plant the seeds, add compost and harvest the strawberries.</li>
+          <li>Buy a hay bale and feed the cow.</li>
+          <li>Trade your produce at the exchange stand.</li>
+          <li>Cook a meal in the kitchen.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>What I built</h2>
+      <div class="text">
+        <ul>
+          <li><strong>Chicko, the guide.</strong> A mascot who shows children what to do next. A game manager tracks what they've done, such as buying an item or feeding the chickens, and shows the right tip. Chicko is linked to the camera manager: if the camera is looking somewhere other than the current task, Chicko appears in a puff of smoke and points the way, then runs off screen while the camera pans.</li>
+          <li><strong>The shop.</strong> It opens only once the camera has fully zoomed in on the stand, then fades in, with the items sorted in a list you can tap.</li>
+          <li><strong>The mission board.</strong> I redesigned the board where missions are accepted, and added extra widgets to the shop menu.</li>
+          <li><strong>Character customisation.</strong> A separate screen for choosing your character's look, with the icons below.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <div class="pair">
+    <figure>
+      <img src="../media/health-app/kitchen.webp" alt="Chicko in the kitchen, with a plate of food on the counter." width="1600" height="900" loading="lazy">
+      <figcaption>Chicko in the kitchen, where each mission ends with a meal.</figcaption>
+    </figure>
+    <figure>
+      <img src="../media/health-app/fence.webp" alt="A close view of the mission board, with Chicko beside it near the fence." width="839" height="559" loading="lazy">
+      <figcaption>Chicko pointing the way to the next task.</figcaption>
+    </figure>
+  </div>
+
+  <div class="story">
+    <section class="block">
+      <h2>Planning the loop</h2>
+      <div class="text">
+        <p>Before building, I mapped the loop and collected UI references so the team agreed on the flow.</p>
+      </div>
+    </section>
+  </div>
+  <figure class="wide">
+    <img src="../media/health-app/gameplay-loop.webp" alt="Diagram of the gameplay loop, from mission board to shop, farm, exchange stand and kitchen." width="1800" height="740" loading="lazy">
+    <figcaption>The gameplay loop.</figcaption>
+  </figure>
+
+  <div class="story">
+    <section class="block">
+      <h2>Interface pieces</h2>
+      <div class="text">
+        <ul class="icons">
+          <li><img src="../media/health-app/ui-1.webp" alt="" loading="lazy"></li>
+          <li><img src="../media/health-app/ui-2.webp" alt="" loading="lazy"></li>
+          <li><img src="../media/health-app/ui-3.webp" alt="" loading="lazy"></li>
+          <li><img src="../media/health-app/ui-4.webp" alt="" loading="lazy"></li>
+          <li><img src="../media/health-app/ui-5.webp" alt="" loading="lazy"></li>
+          <li><img src="../media/health-app/ui-6.webp" alt="" loading="lazy"></li>
+          <li><img src="../media/health-app/ui-7.webp" alt="" loading="lazy"></li>
+          <li><img src="../media/health-app/ui-8.webp" alt="" loading="lazy"></li>
+          <li><img src="../media/health-app/ui-9.webp" alt="" loading="lazy"></li>
+          <li><img src="../media/health-app/ui-10.webp" alt="" loading="lazy"></li>
+          <li><img src="../media/health-app/ui-11.webp" alt="" loading="lazy"></li>
+          <li><img src="../media/health-app/ui-12.webp" alt="" loading="lazy"></li>
+          <li><img src="../media/health-app/ui-13.webp" alt="" loading="lazy"></li>
+        </ul>
+        <p>Buttons, tip box and customisation icons from the app.</p>
+      </div>
+    </section>
+  </div>
+
+  <nav class="next" aria-label="More work">
+    <a href="../dementia-vr/"><span>Previous project</span>VR Experience for a Dementia-friendly Society</a>
+    <a href="../#work"><span>Back to</span>All work</a>
+  </nav>
+</main>
+<footer>© 2026 Toma Ciobotenco</footer>
+</body>
+</html>

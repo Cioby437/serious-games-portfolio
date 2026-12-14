@@ -1,0 +1,94 @@
+@font-face { font-family: "National Park"; src: url(fonts/NationalPark-Regular.woff) format("woff"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "National Park"; src: url(fonts/NationalPark-Bold.woff) format("woff"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url(fonts/Barlow-Regular.woff) format("woff"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url(fonts/Barlow-Medium.woff) format("woff"); font-weight: 500; font-display: swap; }
+
+:root {
+  --paper: #f2f4ef;
+  --sheet: #ffffff;
+  --ink: #17201c;
+  --soft: #56625b;
+  --line: #d3d9d0;
+  --green: #0c6650;
+  --yolk: #f2c14e;
+  --edge: clamp(1.25rem, 5vw, 4rem);
+  --read: 40rem;
+}
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); scroll-behavior: smooth; }
+body { margin: 0; font: 400 1.125rem/1.6 Barlow, "Segoe UI", sans-serif; }
+h1, h2, h3, p, ul, ol, figure, dl, dd { margin: 0; }
+h1, h2, h3 { font-family: "National Park", Barlow, sans-serif; font-weight: 700; line-height: 1.05; letter-spacing: -.01em; }
+a { color: inherit; }
+img, video { display: block; max-width: 100%; height: auto; }
+:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+::selection { background: var(--yolk); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Header */
+.top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 2rem; padding: 1.5rem var(--edge); }
+.name { font: 700 1.25rem/1 "National Park", sans-serif; text-decoration: none; }
+.top nav { display: flex; gap: 1.75rem; }
+.top nav a { text-decoration: none; padding: .25rem 0; border-bottom: 2px solid transparent; }
+.top nav a:hover { border-color: var(--green); }
+
+/* Home */
+.hero { padding: clamp(3rem, 12vh, 8rem) var(--edge) clamp(3rem, 8vh, 5rem); }
+.hero h1 { font-size: clamp(3.25rem, 11vw, 9rem); line-height: .92; letter-spacing: -.03em; }
+.hero p { max-width: 36rem; margin-top: 1.75rem; font-size: clamp(1.25rem, 2.2vw, 1.5rem); line-height: 1.45; }
+.hero .where { margin-top: 1rem; font-size: 1.0625rem; color: var(--soft); }
+
+.work { padding: 0 var(--edge) 5rem; }
+.section-title { font-size: 1.125rem; padding-bottom: .875rem; margin-bottom: 1.75rem; border-bottom: 2px solid var(--ink); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr)); gap: clamp(1.5rem, 3vw, 2.5rem); }
+.tile { display: block; text-decoration: none; }
+.tile .shot { aspect-ratio: 16 / 10; overflow: hidden; background: #dfe4dc; }
+.tile img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.tile:hover img { transform: scale(1.03); }
+.tile h3 { margin-top: 1.125rem; font-size: clamp(1.625rem, 3vw, 2.25rem); }
+.tile p { margin-top: .5rem; max-width: 34rem; color: var(--soft); }
+.tile .tags { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .875rem; padding: 0; list-style: none; }
+.tags li { padding: .125rem .625rem; border: 1.5px solid var(--line); border-radius: 99px; font-size: .9375rem; color: var(--soft); }
+.tile:hover h3 { color: var(--green); }
+@media (prefers-reduced-motion: reduce) { .tile img { transition: none; } }
+
+.about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1rem 3rem; padding: 0 var(--edge) 5rem; }
+.about .section-title { grid-column: 1 / -1; margin-bottom: .75rem; }
+.about h3 { font-size: 1.375rem; }
+.about .text { display: grid; gap: 1rem; max-width: var(--read); }
+.links { display: grid; gap: .5rem; padding: 0; list-style: none; }
+.links a { font-weight: 500; text-underline-offset: .2em; }
+.links a:hover { color: var(--green); }
+@media (max-width: 760px) { .about { grid-template-columns: 1fr; } }
+
+footer { padding: 2rem var(--edge) 2.5rem; border-top: 1px solid var(--line); color: var(--soft); font-size: 1rem; }
+
+/* Project pages */
+.back { display: inline-block; margin: 0 var(--edge); text-decoration: none; color: var(--soft); }
+.back:hover { color: var(--green); }
+.head { padding: 2.5rem var(--edge) 2.5rem; }
+.head h1 { font-size: clamp(2.75rem, 8vw, 6rem); line-height: .95; letter-spacing: -.025em; max-width: 14ch; }
+.head .lede { max-width: 38rem; margin-top: 1.5rem; font-size: clamp(1.25rem, 2.2vw, 1.5rem); line-height: 1.45; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1.25rem 2rem; margin-top: 2.5rem; padding-top: 1.25rem; border-top: 2px solid var(--ink); }
+.facts dt { font-size: .9375rem; color: var(--soft); }
+.facts dd { font-weight: 500; }
+.wide { padding: 0 var(--edge); }
+.wide video, .wide > img { width: 100%; background: #000; }
+figcaption { margin-top: .625rem; font-size: 1rem; color: var(--soft); }
+.story { display: grid; gap: 4rem; padding: 4.5rem var(--edge) 5rem; }
+.block { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1rem 3rem; }
+.block h2 { font-size: clamp(1.5rem, 2.5vw, 2rem); }
+.block .text { display: grid; gap: 1.125rem; max-width: var(--read); }
+.block ul, .block ol { display: grid; gap: .625rem; padding-left: 1.25rem; }
+.block li::marker { color: var(--green); font-weight: 500; }
+.block strong { font-weight: 500; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 2rem; padding: 0 var(--edge); }
+.icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr)); gap: .75rem; padding: 0; list-style: none; }
+.icons li { aspect-ratio: 1; display: grid; place-items: center; padding: .75rem; background: #e3e1ef; border-radius: 10px; }
+.icons img { max-height: 100%; object-fit: contain; }
+.note { padding: 1rem 1.25rem; border-left: 4px solid var(--yolk); background: var(--sheet); }
+.next { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 2.5rem var(--edge); border-top: 1px solid var(--line); }
+.next a { font: 700 clamp(1.25rem, 2.5vw, 1.75rem)/1.2 "National Park", sans-serif; text-decoration: none; }
+.next a:hover { color: var(--green); }
+.next span { display: block; font: 400 1rem/1.4 Barlow, sans-serif; color: var(--soft); }
+@media (max-width: 760px) { .block { grid-template-columns: 1fr; } }

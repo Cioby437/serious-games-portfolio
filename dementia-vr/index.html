@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VR Experience for a Dementia-friendly Society, Toma Ciobotenco</title>
+<meta name="description" content="An adaptive audio system for a VR experience about living with dementia, made for Alzheimer Nederland Oost.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="../">Toma Ciobotenco</a>
+  <nav aria-label="Sections"><a href="../#work">Work</a><a href="../#about">About</a><a href="../#contact">Contact</a></nav>
+</header>
+<main>
+  <a class="back" href="../#work">All work</a>
+  <section class="head">
+    <h1>VR Experience for a Dementia-friendly Society</h1>
+    <p class="lede">In ten minutes of VR, you visit Juliette, an elderly woman living with dementia, and help her through her day. The aim is to build empathy and teach people how to respond to the symptoms.</p>
+    <dl class="facts">
+      <div><dt>My role</dt><dd>Sound designer, audio system</dd></div>
+      <div><dt>Client</dt><dd>Alzheimer Nederland Oost</dd></div>
+      <div><dt>Context</dt><dd>Graduation project, team of students, 2026</dd></div>
+      <div><dt>Tools</dt><dd>Unity, FMOD, FL Studio, Surge XT</dd></div>
+    </dl>
+  </section>
+
+  <figure class="wide">
+    <video controls preload="metadata" poster="../media/dementia-vr/vr-scene.jpg" width="1280" height="674"><source src="../media/dementia-vr/vr-scene.mp4" type="video/mp4"></video>
+    <figcaption>The audio system running in the VR scene, version 2. Use headphones.</figcaption>
+  </figure>
+
+  <div class="story">
+    <section class="block">
+      <h2>The brief</h2>
+      <div class="text">
+        <p>Alzheimer Nederland Oost, a non-profit based in Zutphen, wanted a VR prototype that makes people feel what caring for someone with dementia is like. The first users are the organisation's own staff, who mostly don't play games or use VR, so everything had to feel natural within a few minutes.</p>
+        <p>The experience starts outside Juliette's house and moves into her living room and kitchen. You can talk to her freely: a language model writes her answers, and a cloned voice speaks them.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>What I built</h2>
+      <div class="text">
+        <p>All of the audio, and the system that drives it. Every sound was recorded or made in-house, so there are no licensing problems for the client.</p>
+        <ul>
+          <li><strong>Mood music.</strong> Five pieces, for happy, sad, nostalgic, anxious and furious, each made of at least three instruments. A script on Juliette gives a value for each mood, and FMOD mixes the instruments live, so you hear a blend instead of one track. All five share a key and tempo, so any blend stays in tune.</li>
+          <li><strong>Ambience that follows you.</strong> Outside and inside each have their own soundscape. Volume follows your distance, and reverb and EQ change as you step through the door, so the street goes muffled when you're inside.</li>
+          <li><strong>Juliette's voice.</strong> The client wanted an elderly Dutch woman with a Zutphen accent. I recorded and processed the source material for the voice clone, in Dutch and English.</li>
+          <li><strong>Built for the team.</strong> The system can be adjusted from inside the Unity editor, so the rest of the team can tune it without opening FMOD.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>Testing</h2>
+      <div class="text">
+        <p>Every three weeks I ran a test session with two groups: people with sound design experience, and people without any. Each tester walked from the street into the house, talked to Juliette, and then tried the mood music on its own.</p>
+        <p>In the first round, eight testers rated the sound and gave advice. From their feedback I removed the reverb on the birds, turned down the TV, and shrank the outside-to-inside transition to the size of the doorway. I also planned Steam Audio, so walls would block sound as well as distance.</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="pair">
+    <figure>
+      <video controls preload="metadata" poster="../media/dementia-vr/fmod-session.jpg" width="1280" height="674"><source src="../media/dementia-vr/fmod-session.mp4" type="video/mp4"></video>
+      <figcaption>The mood music in FMOD: instruments fading in and out as the mood values change.</figcaption>
+    </figure>
+    <figure>
+      <video controls preload="metadata" poster="../media/dementia-vr/first-version.jpg" width="1280" height="674"><source src="../media/dementia-vr/first-version.mp4" type="video/mp4"></video>
+      <figcaption>Version 1 in Unity, the build tested in the first round.</figcaption>
+    </figure>
+  </div>
+
+  <nav class="next" aria-label="More work">
+    <a href="../#work"><span>Back to</span>All work</a>
+    <a href="../health-app/"><span>Next project</span>Health App</a>
+  </nav>
+</main>
+<footer>© 2026 Toma Ciobotenco</footer>
+</body>
+</html>
